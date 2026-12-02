@@ -92,7 +92,7 @@ One of the episodes I enjoyed was [How ReactJS was created - with Pete Hunt](htt
 
 <Image src="react-podcast.webp" alt="React Podcast" />
 
-[React Podcast](https://spec.fm/podcasts/reactpodcast) is hosted by [Michael Chan](https://twitter.com/chantastic), but despite the name it's more than just [React](https://reactjs.org/). The interviews are always interesting, and worth listening to such as [Maggie Appleton on the Power of Mental Models](https://spec.fm/podcasts/reactpodcast/68306578) where they discuss the artwork behind her [visual explanations of technology, anthropology, and programming](https://maggieappleton.com/).
+[React Podcast](https://chantastic.fm) is hosted by [Michael Chan](https://twitter.com/chantastic), but despite the name it's more than just [React](https://reactjs.org/). The interviews are always interesting, and worth listening to such as [Maggie Appleton on the Power of Mental Models](https://chantastic.fm/episodes/86) where they discuss the artwork behind her [visual explanations of technology, anthropology, and programming](https://maggieappleton.com/).
 
 ## 14. Remotely Interesting
 
